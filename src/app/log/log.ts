@@ -12,7 +12,6 @@ export class Log {
 
   ngOnInit(): void {
     const socket = new WebSocket(this.backendWsKafkaUrl);
-    // const socket = new WebSocket('ws://localhost:8081/ws/kafka');
 
     socket.onopen = () => {
       console.log('connected to websocket');
